@@ -1,0 +1,85 @@
+body {
+    color:rgb(255, 255, 255);
+    background:#57cc02;
+    margin: 0px;
+    font-family: "Anton", sans-serif;
+}
+
+header {
+    border-bottom: solid 5px #89e119;
+    padding: 30px;
+    font-size: 32px;
+    
+}
+
+.chamada {
+    background: #89e119;
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+margin-right: 5%
+}
+
+h1 {
+  h1 { font-size: 3rem; }   /* antes 50px */
+}
+
+p {
+   p { font-size: 1.5rem; }  /* antes 25px */
+}
+
+
+
+.categorias {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+.episodios {
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+h2 {
+   h2 { font-size: 2.5rem; } /* antes 40px */
+}
+
+.categorias {
+opacity: 0.5;
+
+}
+
+.categorias:hover {
+    opacity: 1.0;
+    
+}
+
+img {
+    height: 200px;
+} 
+
+.menu-acessibilidade{
+    position: fixed;
+    top:2rem;
+    right:20px;
+    z-index: 1000;
+}
+.rotacao-botao{
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+.opcoes-acessibilidade{
+    margin-top:10px;
+    display: flex;
+    flex-direction: column;
+}
+.opcoes-acessibilidade button{
+    margin-bottom: 5px;
+}
+.apresenta-lista{
+    display: none;
+}
